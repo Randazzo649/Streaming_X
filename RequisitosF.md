@@ -15,7 +15,7 @@
 | RF11 | Gerenciar categorias | O sistema deve permitir que o colaborador associe filmes e séries às respectivas categorias e gêneros. |
 | RF12 | Editar conteúdo | O sistema deve permitir que o colaborador edite as informações de filmes e séries cadastrados. |
 | RF13 | Consultar catálogo | O sistema deve permitir que o usuário visualize os filmes e séries disponíveis na plataforma. |
-| RF14 | Buscar conteúdo | O sistema deve permitir que o colaborador pesquise filmes e séries cadastrados na plataforma. |
+| RF14 | Buscar conteúdo | O sistema deve permitir que o usuário pesquise filmes e séries cadastrados na plataforma. |
 | RF15 | Gerenciar elenco | O sistema deve permitir que o colaborador adicione atores, diretores e produtores aos conteúdos. |
 | RF16 | Gerenciar temporadas | O sistema deve permitir que o colaborador adicione, edite e remova temporadas de uma série. |
 | RF17 | Gerenciar episódios | O sistema deve permitir que o colaborador cadastre episódios, informando título, sinopse e duração. |
