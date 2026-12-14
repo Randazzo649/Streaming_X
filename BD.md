@@ -2,37 +2,54 @@
 
 // ----- Tabelas ---- //
 
--- Usuarios
+# Usuarios
 
 |ID| Nome | email | senha | Data_cadastro | ADMIN |
 
 | int | VARCHAR(50) | VARCHAR(150) | VARCHAR(255) | DATETIME | Bool |
 
--- Perfis
+# Perfis
 
-| id_usuario (FK) | id_peril | Nome_perfil | foto |
+| id_usuario (FK) | id_perfil | Nome_perfil | foto |
 
 | int | int | varchar(50) | varchar(100) |
 
-# "foto": caminho da pasta no servidor
+> "foto": caminho do arquivo na pasta dentro do servidor
 
--- Filmes
+# Filmes
 
-|id |nome | descrição | filme | genero |nota | ano | diretor | atores |
+|id |nome | descrição | filme | genero | nota | ano | diretor | atores | duracao |
 
-|int | varchar(100) | varchar(500) | Varchar(100) | varchar(20) | int | int | varchar(50) | varchar(50) |
+|int | varchar(100) | varchar(500) | Varchar(100) | varchar(20) | int | int | varchar(50) | varchar(50) | int |
 
-# "filme": caminho da pasta no servidor
+> "filme": caminho do arquivo na pasta dentro do servidor
 
--- Serie
+# Serie
 
 | id |nome | descrição | genero | nota | ano | diretor | atores |
+
 | int | varchar(100) | varchar(500) | varchar(20) | int | int | varchar(50) | varchar(50) |
 
--- temporada
+# Temporada
 
 | id | id_serie (FK) | nome |
 
--- episodio
+# Episodio
 
-| id | id_temporada (FK) | nome |
+| id | id_temporada (FK) | nome | episodio | numero | duracao |
+
+| int | int | varchar(100) | varchar (100) | int | int |
+
+> duração em segundos, "episodio": caminho do arquivo na pasta dentro do servidor
+
+# Favoritos
+
+| id | id_perfil (FK) | id_filme (FK) | id_serie (FK) | data_favorito |
+
+| int | int | int | int | datetime |
+
+# Assistidos
+
+| id | id_perfil (FK) | id_filme (FK) | id_episodio (FK) | progresso | concluido | data_inicio | ultima_visualizacao |
+
+| int | int | int | int | int | bool | datetime | datetime |
