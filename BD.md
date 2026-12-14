@@ -1,0 +1,1 @@
+# Levantamento do BD para Streaming Web

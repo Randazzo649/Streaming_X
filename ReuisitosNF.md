@@ -1,0 +1,1 @@
+# Requisitos Não Funcionais para Streaming Web

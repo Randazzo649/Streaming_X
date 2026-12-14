@@ -1,0 +1,1 @@
+# Requisitos Funcionais para Streaming Web
