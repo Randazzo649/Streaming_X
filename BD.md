@@ -18,11 +18,11 @@
 
 # Filmes
 
-|id |nome | descrição | filme | genero | nota | ano | diretor | atores | duracao |
+|id |nome | descrição | arquivo_filme | genero | nota | ano | diretor | atores | duracao |
 
 |int | varchar(100) | varchar(500) | Varchar(100) | varchar(20) | int | int | varchar(50) | varchar(50) | int |
 
-> "filme": caminho do arquivo na pasta dentro do servidor
+> "arquivo_filme": caminho do arquivo na pasta dentro do servidor
 
 # Serie
 
@@ -36,11 +36,11 @@
 
 # Episodio
 
-| id | id_temporada (FK) | nome | episodio | numero | duracao |
+| id | id_temporada (FK) | nome | arquivo_episodio | numero | duracao |
 
 | int | int | varchar(100) | varchar (100) | int | int |
 
-> duração em segundos, "episodio": caminho do arquivo na pasta dentro do servidor
+> duração em segundos, "arquivo_episodio": caminho do arquivo na pasta dentro do servidor
 
 # Favoritos
 
