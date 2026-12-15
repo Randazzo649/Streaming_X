@@ -1,55 +1,99 @@
 # Levantamento do BD para Streaming Web
 
-// ----- Tabelas ---- //
+## Usuarios
 
-# Usuarios
+| Coluna        | Tipo de dado |
+| ------------- | ------------ |
+| id (PK)       | INT          |
+| nome          | VARCHAR(50)  |
+| email         | VARCHAR(150) |
+| senha         | VARCHAR(255) |
+| data_cadastro | DATETIME     |
+| admin         | BOOLEAN      |
 
-|ID| Nome | email | senha | Data_cadastro | ADMIN |
+## Perfis
 
-| int | VARCHAR(50) | VARCHAR(150) | VARCHAR(255) | DATETIME | Bool |
+| Coluna          | Tipo de dado |
+| --------------- | ------------ |
+| id_perfil (PK)  | INT          |
+| id_usuario (FK) | INT          |
+| nome_perfil     | VARCHAR(50)  |
+| foto            | VARCHAR(100) |
 
-# Perfis
+> **foto:** caminho do arquivo na pasta dentro do servidor.
 
-| id_usuario (FK) | id_perfil | Nome_perfil | foto |
+## Filmes
 
-| int | int | varchar(50) | varchar(100) |
+| Coluna        | Tipo de dado |
+| ------------- | ------------ |
+| id (PK)       | INT          |
+| nome          | VARCHAR(100) |
+| descricao     | VARCHAR(500) |
+| arquivo_filme | VARCHAR(100) |
+| genero        | VARCHAR(20)  |
+| nota          | INT          |
+| ano           | INT          |
+| diretor       | VARCHAR(50)  |
+| atores        | VARCHAR(50)  |
+| duracao       | INT          |
 
-> "foto": caminho do arquivo na pasta dentro do servidor
+> **arquivo_filme:** caminho do arquivo na pasta dentro do servidor.
+> **duracao:** em segundos.
 
-# Filmes
+## Serie
 
-|id |nome | descrição | arquivo_filme | genero | nota | ano | diretor | atores | duracao |
+| Coluna    | Tipo de dado |
+| --------- | ------------ |
+| id (PK)   | INT          |
+| nome      | VARCHAR(100) |
+| descricao | VARCHAR(500) |
+| genero    | VARCHAR(20)  |
+| nota      | INT          |
+| ano       | INT          |
+| diretor   | VARCHAR(50)  |
+| atores    | VARCHAR(50)  |
 
-|int | varchar(100) | varchar(500) | Varchar(100) | varchar(20) | int | int | varchar(50) | varchar(50) | int |
+## Temporada
 
-> "arquivo_filme": caminho do arquivo na pasta dentro do servidor
+| Coluna        | Tipo de dado |
+| ------------- | ------------ |
+| id (PK)       | INT          |
+| id_serie (FK) | INT          |
+| nome          | VARCHAR(100) |
 
-# Serie
+## Episodio
 
-| id |nome | descrição | genero | nota | ano | diretor | atores |
+| Coluna            | Tipo de dado |
+| ----------------- | ------------ |
+| id (PK)           | INT          |
+| id_temporada (FK) | INT          |
+| nome              | VARCHAR(100) |
+| arquivo_episodio  | VARCHAR(100) |
+| numero            | INT          |
+| duracao           | INT          |
 
-| int | varchar(100) | varchar(500) | varchar(20) | int | int | varchar(50) | varchar(50) |
+> **arquivo_episodio:** caminho do arquivo na pasta dentro do servidor.
+> **duracao:** em segundos.
 
-# Temporada
+## Favoritos
 
-| id | id_serie (FK) | nome |
+| Coluna         | Tipo de dado |
+| -------------- | ------------ |
+| id (PK)        | INT          |
+| id_perfil (FK) | INT          |
+| id_filme (FK)  | INT          |
+| id_serie (FK)  | INT          |
+| data_favorito  | DATETIME     |
 
-# Episodio
+## Assistidos
 
-| id | id_temporada (FK) | nome | arquivo_episodio | numero | duracao |
-
-| int | int | varchar(100) | varchar (100) | int | int |
-
-> duração em segundos, "arquivo_episodio": caminho do arquivo na pasta dentro do servidor
-
-# Favoritos
-
-| id | id_perfil (FK) | id_filme (FK) | id_serie (FK) | data_favorito |
-
-| int | int | int | int | datetime |
-
-# Assistidos
-
-| id | id_perfil (FK) | id_filme (FK) | id_episodio (FK) | progresso | concluido | data_inicio | ultima_visualizacao |
-
-| int | int | int | int | int | bool | datetime | datetime |
+| Coluna              | Tipo de dado |
+| ------------------- | ------------ |
+| id (PK)             | INT          |
+| id_perfil (FK)      | INT          |
+| id_filme (FK)       | INT          |
+| id_episodio (FK)    | INT          |
+| progresso           | INT          |
+| concluido           | BOOLEAN      |
+| data_inicio         | DATETIME     |
+| ultima_visualizacao | DATETIME     |
