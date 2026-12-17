@@ -37,13 +37,13 @@ public class Assistidos {
     public void setProgresso(int progresso) {
         this.progresso = progresso;
     }
-    public void setConcluido(int concluido) {
+    public void setConcluido(boolean concluido) {
         this.concluido = concluido;
     }
-    public void setDataInicio(int data_inicio) {
+    public void setDataInicio(String data_inicio) {
         this.data_inicio = data_inicio;
     }
-    public void setUltimaVisualizacao(int ultima_visualizacao) {
+    public void setUltimaVisualizacao(String ultima_visualizacao) {
         this.ultima_visualizacao = ultima_visualizacao;
     }
 
@@ -82,7 +82,7 @@ public class Assistidos {
         "id: " + this.concluido + "\n" +
         "id: " + this.data_inicio + "\n" +  
         "id: " + this.ultima_visualizacao;
-
+        return informacao;
     }
 
 }
