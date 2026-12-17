@@ -1,87 +1,87 @@
 public class Assistidos {
     private int id;
-    private int idPerfil;
-    private int idFilme;
-    private int idEpisodio;
+    private int id_perfil;
+    private int id_filme;
+    private int id_episodio;
     private int progresso;
     private boolean concluido;
-    private String dataInicio;
-    private String ultimaVisualizacao;
+    private String data_inicio;
+    private String ultima_visualizacao;
     public Assistidos() {
         
     }
 
-    public Assistidos (int id, int idPerfil, int idFilme, int idEpisodio, int progresso, boolean concluido, String dataInicio, String ultimaVisualizacao) {
+    public Assistidos (int id, int id_perfil, int id_filme, int id_episodio, int progresso, boolean concluido, String data_inicio, String ultima_visualizacao) {
         this.id = id;
-        this.idPerfil = idPerfil;
-        this.idFilme = idFilme;
-        this.idEpisodio = idEpisodio;
+        this.id_perfil = id_perfil;
+        this.id_filme = id_filme;
+        this.id_episodio = id_episodio;
         this.progresso = progresso;
         this.concluido = concluido;
-        this.dataInicio = dataInicio;
-        this.ultimaVisualizacao = ultimaVisualizacao;
+        this.data_inicio = data_inicio;
+        this.ultima_visualizacao = ultima_visualizacao;
     }
 
     public void setId(int id) {
-        return.id = id ;
+        this.id = id ;
     }
-    public void setIdPerfil(int idPerfil) {
-        return.idPerfil = idPerfil ;
+    public void setIdPerfil(int id_perfil) {
+        this.id_perfil = id_perfil ;
     }
-    public void setIdFilme(int idFilme) {
-        return.idFilme = idFilme ;
+    public void setIdFilme(int id_filme) {
+        this.id_filme = id_filme ;
     }
-    public void setIdEpisodio(int idEpisodio) {
-        return.idEpisodio = idEpisodio ;
+    public void setIdEpisodio(int id_episodio) {
+        this.id_episodio = id_episodio ;
     }
     public void setProgresso(int progresso) {
-        return.progresso = progresso;
+        this.progresso = progresso;
     }
     public void setConcluido(int concluido) {
-        return.concluido = concluido;
+        this.concluido = concluido;
     }
-    public void setDataInicio(int dataInicio) {
-        return.dataInicio = dataInicio;
+    public void setDataInicio(int data_inicio) {
+        this.data_inicio = data_inicio;
     }
-    public void setUltimaVisualizacao(int ultimaVisualizacao) {
-        return.ultimaVisualizacao = ultimaVisualizacao;
+    public void setUltimaVisualizacao(int ultima_visualizacao) {
+        this.ultima_visualizacao = ultima_visualizacao;
     }
 
-    public String getId(){
+    public int getId(){
         return this.id;
     }
-    public String getIdPerfil(){
-        return this.idPerfil;
+    public int getIdPerfil(){
+        return this.id_perfil;
     }
-    public String getIdFilme(){
-        return this.idFilme;
+    public int getIdFilme(){
+        return this.id_filme;
     }
-    public String getIdEpisodio(){
-        return this.idEpisodio;
+    public int getIdEpisodio(){
+        return this.id_episodio;
     }
-    public String getProgresso(){
+    public int getProgresso(){
         return this.progresso;
     }
-    public String getConcluido(){
+    public boolean getConcluido(){
         return this.concluido;
     }
     public String getDataInicio(){
-        return this.dataInicio;
+        return this.data_inicio;
     }
     public String getUltimaVisualizacao(){
-        return this.ultimaVisualizacao;
+        return this.ultima_visualizacao;
     }
 
     public String mostrarInformacoes() {
         String informacao = "informações: \n" +
         "id: " + this.id + "\n" + 
-        "id: " + this.idPerfil + "\n" +
-        "id: " + this.idFilme + "\n" +  
-        "id: " + this.idEpisodio + "\n" +
+        "id: " + this.id_perfil + "\n" +
+        "id: " + this.id_filme + "\n" +  
+        "id: " + this.id_episodio + "\n" +
         "id: " + this.progresso + "\n" +
         "id: " + this.concluido + "\n" +
-        "id: " + this.dataInicio + "\n" +  
-        "id: " + this.ultimaVisualizacao;
+        "id: " + this.data_inicio + "\n" +  
+        "id: " + this.ultima_visualizacao;
 
     }
 
