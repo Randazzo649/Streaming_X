@@ -1,28 +1,28 @@
 public class Perfil {
-    private int idUsuario;
-    private int idPerfil;
+    private int id_usuario;
+    private int id;
     private String nome;
     private String foto;
     public Perfil(){
         
     }
-    public Perfil(int idUsuario, int idPerfil, String nome, String foto){
-        this.idUsuario = idUsuario;
-        this.idPerfil = idPerfil;
+    public Perfil(int id_usuario, int id, String nome, String foto){
+        this.id_usuario = id_usuario;
+        this.id = id;
         this.nome = nome;
         this.foto = foto;
     }
     public int getIdUsuario(){
-        return this.idUsuario;
+        return this.id_usuario;
     }
-    public void setIdUsuario(int idUsuario){
-        this.idUsuario = idUsuario;
+    public void setIdUsuario(int id_usuario){
+        this.id_usuario = id_usuario;
     }
     public int getIdPerfil(){
-        return this.idPerfil;
+        return this.id;
     }
-    public void setIdPerfil(int idPerfil){
-        this.idPerfil = idPerfil;
+    public void setIdPerfil(int id){
+        this.id = id;
     }
     public String getNome(){
         return this.nome;
@@ -38,8 +38,8 @@ public class Perfil {
     }
     public String mostrarInformacoes(){
         String informacao = "Informações: \n" + 
-        "ID do usuário: " + this.idUsuario + "\n" +
-        "ID do perfil: " + this.idPerfil + "\n" +
+        "ID do usuário: " + this.id_usuario + "\n" +
+        "ID do perfil: " + this.id + "\n" +
         "Nome: " + this.nome + "\n" +
         "Foto: " + this.foto;
         return informacao;
