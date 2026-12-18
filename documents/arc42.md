@@ -1,5 +1,10 @@
 # Projeto Streaming Web
 
+## Desenvolvido Por
+
+- Lucas
+- Fernanda
+
 ## 1. Introdução e Metas
 
 O sistema tem como objetivo ser uma plataforma de streaming contendo filmes e series para usuarios de diversas faixas etarias e generos além de Administradores que podem colocar obras no site. As principais funcionalidades do sistema são:
@@ -35,10 +40,10 @@ As metas de qualidade do sistema são:
 Os principais stakeholders da plataforma são os usuarios consumidores de obras como filmes e series além de administradores.
 
 
-# 3 - CONTEXTO E ESCOPO
+## 3 - Contexto e Escopo
 O sistema tem como objetivo disponibilizar uma plataforma gratuita para visualização e consumo de filmes e séries. A plataforma permite que os usuários naveguem pelo catálogo de obras cinematográficas, assistam aos conteúdos disponíveis, realizem avaliações e façam downloads. Além disso, o sistema disponibiliza funcionalidades administrativas que permitem o gerenciamento do catálogo, possibilitando a inclusão e a remoção de filmes e séries.
 
-# 3.1 - CONTEXTO DE NEGÓCIO
+### 3.1 - Contexto de Negócio
 Usuários => usa o sistema para avaliar, assistir, baixar e visualizar filmes e séries de forma gratuita. 
 Administrador => responsável por adicionar e remover filmes e séries da plataforma
 
@@ -61,7 +66,7 @@ flowchart LR
 
 
 
-# 3.2 - CONTEXTO TÉCNICO
+### 3.2 - Contexto Técnico
 O sistema utiliza HTML, CSS e JavaScript no frontend, Java no backend e MySQL para armazenamento dos dados. A tecnologia de armazenamento dos vídeos ainda será definida.
 
 ```mermaid

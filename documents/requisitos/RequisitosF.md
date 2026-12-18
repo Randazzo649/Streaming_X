@@ -25,3 +25,7 @@
 | RF21 | Continuar assistindo | O sistema deve permitir que o usuário retome a reprodução de um conteúdo a partir do ponto em que parou. |
 | RF22 | Filtros de pesquisa | O sistema deve permitir que o usuário filtre os resultados de busca por gênero, categoria, ano de lançamento e outros critérios disponíveis. |
 | RF23 | Criar perfil | O sistema deve permitir que o usuário crie novos perfis vinculados à sua conta. |
+
+## Desenvolvido Por
+
+- Henrique

@@ -97,3 +97,7 @@
 | concluido           | BOOLEAN      |
 | data_inicio         | DATETIME     |
 | ultima_visualizacao | DATETIME     |
+
+## Desenvolvido Por
+
+- Henrique
