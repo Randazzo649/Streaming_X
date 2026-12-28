@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #21191e;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100%;
+}
+
+header {
+  width: 100%;
+  padding: max(1em, 2%) 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 15%;
+  max-width: 4em;
+  height: auto;
+  object-fit: contain;
+}
+
+header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 100%;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+header a:hover {
+  color: #00c853;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1% 0 4%;
+}
+
+.Login {
+  width: 92%;
+  max-width: 33.75em;
+  padding: 1.25em 0 1.5em;
+  border-radius: 1.125em;
+  background-color: #281f25;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.Login > * {
+  width: 84%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Login h1 {
+  font-size: 225%;
+  text-align: center;
+  margin-bottom: 2%;
+}
+
+.Login p {
+  font-size: 143.75%;
+  text-align: center;
+  color: #d0c9ce;
+  margin-bottom: 4%;
+}
+
+.campo {
+  margin-bottom: 2%;
+}
+
+.campo label {
+  display: block;
+  font-size: 112.5%;
+  font-weight: bold;
+  margin-bottom: 1.5%;
+}
+
+.campo input:not([type="submit"]) {
+  width: 100%;
+  height: 3.125em;
+  padding: 0 3%;
+  font: inherit;
+  background-color: transparent;
+  border: 1px solid #71666e;
+  border-radius: 0.6em;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.campo input:focus {
+  border-color: #00c853;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5em;
+  margin-top: 5%;
+  margin-bottom: 8%;
+}
+
+.links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 81.25%;
+  transition: color 0.3s;
+}
+
+.links a:hover {
+  color: #00c853;
+}
+
+.botao {
+  display: flex;
+  justify-content: center;
+}
+
+#entrar {
+  width: 38%;
+  min-width: 8.5em;
+  padding: 0.4em 0;
+  border: 1px solid #ffffff;
+  border-radius: 0.5em;
+  background-color: #00c853;
+  color: #111111;
+  font-size: 125%;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background-color 0.3s,
+    transform 0.2s;
+}
+
+#entrar:hover {
+  background-color: #00e060;
+  transform: scale(1.02);
+}
+
+@media (max-width: 37.5em) {
+  .Login > * {
+    width: 88%;
+  }
+
+  .Login h1 {
+    font-size: 187.5%;
+  }
+
+  .Login p {
+    font-size: 106.25%;
+  }
+
+  .campo label {
+    font-size: 93.75%;
+  }
+}
