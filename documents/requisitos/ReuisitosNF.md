@@ -24,3 +24,7 @@ RNF11 - Após o login, a tela inicial deve exibir a estrutura principal e as pri
 acessos. Os demais conteúdos podem ser carregados progressivamente conforme o usuário navega.
 
 RNF12 - Durante a reprodução, o sistema deve registrar o ponto de reprodução do usuário em até 5 segundos após a pausa ou o encerramento da reprodução.
+
+## Desenvolvido Por
+
+- Bruno

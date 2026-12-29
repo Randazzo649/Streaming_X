@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamingX - Cadastro</title>
+    <link rel="stylesheet" href="../static/css/cadastro.css" />
+  </head>
+  <body>
+    <header>
+      <img src="../static/imgs/streamingX-logo.png" alt="StreamingX" class="logo" />
+      <a href="login.html">Entrar</a>
+    </header>
+    <main>
+      <section class="Cadastro">
+        <h1>Crie sua conta</h1>
+        <p>Cadastre-se e comece a assistir agora mesmo.</p>
+
+        <form
+          action="perfis.html"
+          method="post"
+          id="formCadastro"
+          onsubmit="return validar();"
+        >
+          <div class="campo">
+            <label for="nome">Nome Completo</label><br />
+            <input type="text" id="nome" name="nome" required />
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label><br />
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="campo">
+            <label for="senha">Senha</label><br />
+            <input type="password" id="senha" name="senha" required />
+          </div>
+          <div class="campo">
+            <label for="senha2">Confirmar Senha</label><br />
+            <input type="password" id="senha2" name="senha2" required />
+          </div>
+          <div class="campo">
+            <input
+              type="submit"
+              id="cadastrar"
+              name="cadastrar"
+              value="Criar conta"
+            /><br />
+            <label for="termos">
+              <input type="checkbox" id="termos" name="termos" />
+              Concordo com os <a href="#">Termos de Uso</a> e a
+              <a href="#">Política de Privacidade</a> do StreamingX.
+            </label>
+          </div>
+        </form>
+      </section>
+    </main>
+    <script>
+      const nome = document.getElementById("nome");
+      const email = document.getElementById("email");
+      const senha = document.getElementById("senha");
+      const senha2 = document.getElementById("senha2");
+      const termos = document.getElementById("termos");
+
+      function verificarCampos() {
+        if (
+          nome.value.trim() === "" ||
+          email.value.trim() === "" ||
+          senha.value === "" ||
+          senha2.value === ""
+        ) {
+          alert("Preencha todos os campos!");
+          return false;
+        }
+
+        return true;
+      }
+
+      function verificarSenhas() {
+        if (senha.value !== senha2.value) {
+          alert("As senhas não coincidem!");
+          return false;
+        }
+
+        return true;
+      }
+
+      function verificarTermos() {
+        if (!termos.checked) {
+          alert("Você precisa aceitar os Termos de Uso!");
+          return false;
+        }
+
+        return true;
+      }
+
+      function verificarEmail() {
+        const regex = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
+
+        if (!regex.test(email.value.trim())) {
+          alert("Digite um e-mail válido!");
+          return false;
+        }
+
+        return true;
+      }
+
+      function validar() {
+        if (
+          verificarCampos() &&
+          verificarSenhas() &&
+          verificarTermos() &&
+          verificarEmail()
+        ) {
+          alert("Cadastro realizado com sucesso!");
+          return true;
+        }
+
+        return false;
+      }
+    </script>
+  </body>
+</html>
