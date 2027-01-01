@@ -1,0 +1,286 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+:root {
+    --fundo: #231a20;
+    --verde: #07c550;
+    --verde-claro: #12e564;
+    --branco: #fdfffc;
+    --texto-escuro: #14100f;
+    --card: #d9d9d9;
+    --margem: 3%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-family: "Montserrat", sans-serif;
+    font-size: 100%;
+    background-color: var(--fundo);
+    color: var(--branco);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--branco);
+    outline-offset: 3px;
+}
+
+/* ---------- Cabeçalho (fica por cima do banner) ---------- */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    padding: 1.5% var(--margem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-esquerda {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    gap: 3%;
+}
+
+.logo {
+    width: 18%;
+}
+
+.logo img {
+    display: block;
+    width: 100%;
+}
+
+.menu-usuario {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 4%;
+}
+
+/* Botões que são só um ícone */
+.botao-icone {
+    display: flex;
+    background: none;
+    border: none;
+    color: var(--branco);
+    cursor: pointer;
+}
+
+.botao-icone svg {
+    width: 28px;
+    height: 28px;
+}
+
+.botao-icone:hover {
+    color: var(--verde-claro);
+}
+
+.botao-perfil {
+    padding: 4px;
+    background-color: var(--fundo);
+    border: 2px solid var(--verde);
+    border-radius: 50%;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--branco);
+    outline-offset: 3px;
+}
+
+/* ---------- Banner de destaque ---------- */
+
+/* O aspect-ratio dá a altura mínima; se o texto precisar de mais, o banner cresce */
+.banner-destaque {
+    position: relative;
+    aspect-ratio: 2 / 1;
+}
+
+/* A imagem fica numa camada atrás do texto, sempre na mesma proporção */
+.banner-destaque::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    background:
+        linear-gradient(to bottom, rgba(35, 26, 32, 0) 50%, var(--fundo) 100%),
+        url("banner_black_clover.png") center top / cover no-repeat;
+}
+
+/* 33% da largura é onde termina o logo do Black Clover na imagem */
+.banner-conteudo {
+    padding: 33% var(--margem) 0 6.4%;
+}
+
+/* O nome já aparece na imagem: este h2 fica só para leitores de tela */
+.banner-conteudo h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.banner-info {
+    display: flex;
+    align-items: center;
+    gap: 1.2%;
+    font-size: 90%;
+    font-weight: 500;
+}
+
+.classificacao {
+    padding: 0 0.6%;
+    background-color: #f5b921;
+    color: var(--texto-escuro);
+    font-weight: 700;
+    line-height: 160%;
+    border-radius: 4px;
+}
+
+.banner-descricao {
+    width: 50%;
+    min-width: 280px;
+    margin: 1.2% 0 2%;
+    line-height: 150%;
+}
+
+.banner-botoes {
+    display: flex;
+    align-items: center;
+    gap: 1%;
+}
+
+.banner-botoes button {
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 100%;
+    font-weight: 600;
+    line-height: 270%;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-assistir {
+    padding: 0 3%;
+    background-color: var(--verde);
+    color: var(--texto-escuro);
+}
+
+.botao-assistir:hover {
+    background-color: var(--verde-claro);
+}
+
+.botao-adicionar {
+    width: 43px;
+    background-color: rgba(253, 255, 252, 0.25);
+    color: var(--branco);
+}
+
+.botao-adicionar:hover {
+    background-color: rgba(253, 255, 252, 0.4);
+}
+
+/* ---------- Carrosséis de conteúdo ---------- */
+
+.secao-conteudos,
+.secao-top10 {
+    position: relative;
+    margin: 4% 0;
+}
+
+.secao-conteudos h2,
+.secao-top10 h2 {
+    padding: 0 var(--margem);
+    margin-bottom: 2%;
+    font-size: 150%;
+    font-weight: 600;
+}
+
+.lista-conteudos {
+    width: 100%;
+    padding: 0 var(--margem);
+    display: flex;
+    gap: 2.4%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.lista-conteudos::-webkit-scrollbar {
+    display: none;
+}
+
+/* A altura vem do aspect-ratio, calculada a partir da largura */
+.card {
+    flex: 0 0 24%;
+    aspect-ratio: 94 / 122;
+    background-color: var(--card);
+    border-radius: 9% / 7%;
+    overflow: hidden;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Botões do carrossel */
+.seta {
+    position: absolute;
+    bottom: 0;
+    width: 6%;
+    aspect-ratio: 6 / 29.3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    color: var(--branco);
+    font-family: inherit;
+    font-size: 250%;
+    cursor: pointer;
+}
+
+.seta-voltar {
+    left: 0;
+    background: linear-gradient(to left, transparent, rgba(35, 26, 32, 0.9));
+}
+
+.seta-avancar {
+    right: 0;
+    background: linear-gradient(to right, transparent, rgba(35, 26, 32, 0.9));
+}
+
+.seta:hover {
+    color: var(--verde-claro);
+}
+
+.seta:focus-visible {
+    outline: 3px solid var(--branco);
+    outline-offset: -3px;
+}
+
+.seta[hidden] {
+    display: none;
+}

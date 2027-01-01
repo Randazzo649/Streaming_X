@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <title>StreamingX</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-esquerda">
+            <button class="botao-icone botao-menu" type="button" aria-label="Abrir menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            </button>
+            <div class="logo">
+                <a href="home.html"><img src="StreamingX-logo.png" alt="StreamingX"></a>
+            </div>
+        </div>
+
+        <!-- Escondido por enquanto: vira o menu lateral -->
+        <nav class="menu-lateral" hidden>
+            <a href="home.html">Início</a>
+            <a href="#">Filmes</a>
+            <a href="#">Séries</a>
+            <a href="#">Infantil</a>
+            <a href="#">Em alta</a>
+        </nav>
+
+        <div class="menu-usuario">
+            <button class="botao-icone botao-pesquisar" type="button" aria-label="Pesquisar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            </button>
+            <button class="botao-icone botao-lista" type="button" aria-label="Minha lista">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>
+            </button>
+            <button class="botao-icone botao-perfil" type="button" aria-label="Perfil">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-destaque">
+            <div class="banner-conteudo">
+                <h2>Black Clover</h2>
+                <div class="banner-info">
+                    <span class="classificacao">12</span>
+                    <span>Anime | Aventura | Ação</span>
+                </div>
+                <p class="banner-descricao">Em um mundo onde a magia é tudo, Asta nasceu sem nenhuma. Mesmo assim, ele quer se tornar o Rei Mago.</p>
+                <div class="banner-botoes">
+                    <button class="botao-assistir" type="button">&#9654;&#xFE0E; Assistir T1 Ep. 1</button>
+                    <button class="botao-adicionar" type="button" aria-label="Adicionar à minha lista">+</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-conteudos">
+            <h2>Para você</h2>
+            <div class="lista-conteudos">
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+            </div>
+            <button class="seta seta-voltar" type="button" aria-label="Voltar">&#8249;</button>
+            <button class="seta seta-avancar" type="button" aria-label="Avançar">&#8250;</button>
+        </section>
+
+        <section class="secao-conteudos">
+            <h2>Em alta no mundo</h2>
+            <div class="lista-conteudos">
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+            </div>
+            <button class="seta seta-voltar" type="button" aria-label="Voltar">&#8249;</button>
+            <button class="seta seta-avancar" type="button" aria-label="Avançar">&#8250;</button>
+        </section>
+
+        <section class="secao-top10">
+            <h2>TOP 10 <span>Filmes</span></h2>
+            <div class="lista-top10">
+
+            </div>
+        </section>
+    </main>
+
+    <script src="home.js"></script>
+</body>
+
+</html>
